@@ -4,6 +4,14 @@ All notable changes to `optimisation-service-client` are listed here. The
 format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 the project uses [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- **Notice on limits.** A solve that met a size or time limit on the service
+  comes back with a notice saying which limit, and what would lift it – under
+  `OptClientV1.NOTICE` in the parsed maps. `OptModel` logs it as a warning.
+
 ## [1.1.0] – 2026-11-11
 
 Upgrading from 1.0.0, three changes can alter what existing code does without

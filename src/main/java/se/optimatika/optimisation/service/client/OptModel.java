@@ -478,6 +478,11 @@ public final class OptModel {
 
     private OptResult handleResult(final Map<String, Object> response) {
 
+        Object notice = response.get(OptClientV1.NOTICE);
+        if (notice != null) {
+            RemoteSolve.LOGGER.log(System.Logger.Level.WARNING, notice.toString());
+        }
+
         OptResult result = (OptResult) response.get(OptClientV1.RESULT);
 
         if (result == null) {

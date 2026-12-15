@@ -154,6 +154,11 @@ public final class OptClientV1 {
      */
     public static final String KEY = "key";
     /**
+     * Map key for the notice ({@link String}) the service gives a solve that met a size or time limit: which
+     * limit, and what would lift it. Present only when the status is {@code "DONE"} and the solve met a limit.
+     */
+    public static final String NOTICE = "notice";
+    /**
      * Map key for the number of already running solves that {@link #abortAll()} stopped.
      *
      * @deprecated {@link #abortAll()} no longer returns anything: servers no longer offer abort-all. To be
