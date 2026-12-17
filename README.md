@@ -2,11 +2,11 @@
 
 [![Maven Central](https://img.shields.io/maven-central/v/se.optimatika/optimisation-service-client)](https://central.sonatype.com/artifact/se.optimatika/optimisation-service-client)
 
-A Java client for the [Optimisation Service](https://optimatika.se/optimisation-service/). Build an LP, QP or MIP model in code, submit it to the service — Optimatika's public shared instance to get started and test, your own deployment in production — and get the result back, all with plain Java and zero dependencies.
+A Java client for the [Optimisation Service](https://www.optimatika.se/optimisation-service/?utm_source=github-readme&utm_campaign=optimisation-service-client). Build an LP, QP or MIP model in code, submit it to the service — Optimatika's public shared instance to get started and test, your own deployment in production — and get the result back, all with plain Java and zero dependencies.
 
 This client is the recommended way for Java developers to interact with the Optimisation Service. It is not required — the service also accepts models over plain REST in MPS or LP format — but it is the simplest path from code to solution.
 
-The client needs a service to talk to. Optimatika's shared instance, `https://service-api.optimatika.se`, is free and needs no sign-up; without a licence key it runs ojAlgo's own solvers on models of up to 1,000 variables or constraints. Or run the service yourself: the image is public and can be pulled without credentials. A licence key from the [Optimatika Subscription](https://optimatika.se/subscription/) unlocks the full solver suite and additional capacity, on either.
+The client needs a service to talk to. Optimatika's shared instance, `https://service-api.optimatika.se`, is free and needs no sign-up; without a licence key it runs ojAlgo's own solvers on models of up to 1,000 variables or constraints. Or run the service yourself: the image is public and can be pulled without credentials. A licence key from the [Optimatika Subscription](https://www.optimatika.se/subscription/?utm_source=github-readme&utm_campaign=optimisation-service-client) unlocks the full solver suite and additional capacity, on either.
 
 ## Design
 
@@ -71,7 +71,7 @@ The client is split into two distinct layers:
 
 This separation means you can use the HTTP client directly without the model builder, or replace the model builder without touching the HTTP layer.
 
-`OptModel` is written much like ojAlgo's `ExpressionsBasedModel`. To move a model from one to the other, see [ExpressionsBasedModel and OptModel, side by side](https://optimatika.se/optimisation-service/docs/expressionsbasedmodel-vs-optmodel/).
+`OptModel` is written much like ojAlgo's `ExpressionsBasedModel`. To move a model from one to the other, see [ExpressionsBasedModel and OptModel, side by side](https://www.optimatika.se/optimisation-service/docs/expressionsbasedmodel-vs-optmodel/?utm_source=github-readme&utm_campaign=optimisation-service-client).
 
 The `putOnQueue` and `pollResult` method signatures match ojAlgo's `Optimisation.ModelSubmitter` and `Optimisation.ResultPoller` functional interfaces, so they can be passed directly as method references.
 
@@ -205,7 +205,7 @@ Set `OPTIMATIKA_LICENCE_KEY` instead of giving the key, to keep it out of your s
 
 ## Support
 
-Bugs in the client, or in the Optimisation Service itself: [issues](https://github.com/optimatika/optimisation-service-client/issues) – open to everyone. Questions are answered as described in [SUPPORT.md](https://github.com/optimatika/.github/blob/master/SUPPORT.md). With a subscription, start a case through the [contact form](https://www.optimatika.se/contact/) instead.
+Bugs in the client, or in the Optimisation Service itself: [issues](https://github.com/optimatika/optimisation-service-client/issues) – open to everyone. Questions are answered as described in [SUPPORT.md](https://github.com/optimatika/.github/blob/master/SUPPORT.md). With a subscription, start a case through the [contact form](https://www.optimatika.se/contact/?utm_source=github-readme&utm_campaign=optimisation-service-client) instead.
 
 ## License
 
